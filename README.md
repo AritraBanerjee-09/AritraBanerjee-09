@@ -34,7 +34,7 @@ Data Analyst | SAP ABAP Developer | Python & SQL Enthusiast
 
 
 
-🎓 Final-year **B.Tech Electronics & Computer Science Engineering** student at **KIIT University**
+🎓 Graduated **B.Tech Electronics & Computer Science Engineering** student at **KIIT University**
 
 
 
