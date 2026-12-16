@@ -107,8 +107,8 @@ An end-to-end analytics project on vendor performance.
 ## 🧠 Competitive Programming
 
 <p align="center">
-  <a href="https://leetcode.com/u/coldcoffe09/">
-    <img src="https://leetcard.jacoblin.cool/coldcoffe09?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats"/>
+  <a href="https://leetcode.com/u/baritra/">
+    <img src="https://leetcard.jacoblin.cool/baritra?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats"/>
   </a>
 </p>
 
@@ -120,7 +120,8 @@ An end-to-end analytics project on vendor performance.
   <a href="https://www.linkedin.com/in/aritra-banerjee-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
   <a href="https://github.com/AritraBanerjee-09"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
   <a href="mailto:aritrab16118@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://aritrabanerjee-09.github.io/My-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://aritrab.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+
 </p>
 
 ---
